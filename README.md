@@ -1,0 +1,1 @@
+<h1>this is html scrpit to practise git and github</h1>
